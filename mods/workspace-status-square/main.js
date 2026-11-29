@@ -154,7 +154,7 @@ export default class WorkspaceStatus extends View {
         .child(div().text_color(t.dim).child(label))
         .child(div().w(36).h(4).rounded_full().bg(t.dim)
           .when(Boolean(entry), el => el.child(div().w(36 * remaining / 100).h(4).rounded_full().bg(color))))
-        .child(div().when(Boolean(entry), el => el.w(28).text_right()).text_color(entry ? t.muted : t.dim)
+        .child(div().when(Boolean(entry), el => el.w(28).text_left()).text_color(entry ? t.muted : t.dim)
           .child(entry ? `${Math.round(remaining)}%` : "—"));
     };
     return h_flex().gap(6).items_center()
